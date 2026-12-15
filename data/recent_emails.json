@@ -1,8 +1,12 @@
 {
   "patches": [
     {
-      "url": "https://support.esri.com/en-us/patches-updates/2026/arcgis-server-12-1-mosaic-dataset-with-source-data-in-cloud-storage-publishing-patch",
-      "timestamp": 1796086045
+      "url": "https://support.esri.com/en-us/patches-updates/2026/arcgis-data-store-12-2-upgrade-and-reliability-patch",
+      "timestamp": 1797325399
+    },
+    {
+      "url": "https://support.esri.com/en-us/patches-updates/2026/arcgis-video-server-security-2026-update-1-patch",
+      "timestamp": 1797325399
     }
   ]
 }
